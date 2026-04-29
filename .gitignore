@@ -1,0 +1,43 @@
+# Data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.bed
+*.gtf
+*.gff
+*.fa
+*.fasta
+*.fa.gz
+
+# Results (large files)
+*.h5
+*.h5ad
+*.mtx
+*.mtx.gz
+
+# Environment
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Nextflow
+.nextflow/
+.nextflow.log*
+work/
+results/
+
+# Conda
+*.conda
